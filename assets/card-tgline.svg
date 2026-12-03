@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" width="560" height="230">
+<style>.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.dot{animation:p 2s ease-in-out infinite;transform-origin:center;transform-box:fill-box} @keyframes p{50%{opacity:.3;transform:scale(.6)}}
+.bar{animation:b 3s ease-in-out infinite alternate} @keyframes b{from{opacity:.5}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172e"/><stop offset="1" stop-color="#060a13"/></linearGradient></defs>
+<rect x=".5" y=".5" width="559" height="229" rx="16" fill="url(#bg)" stroke="#6699d1" stroke-opacity=".3"/>
+<rect class="bar" x="0" y="20" width="4" height="56" rx="2" fill="#fbbf24"/>
+<text x="32" y="44" class="m" font-size="12" fill="#fbbf24" letter-spacing="1.5">OPEN SOURCE</text>
+<text x="32" y="84" class="s" font-size="30" font-weight="700" fill="#fff" letter-spacing="-.5">tgline</text>
+<rect x="402.8" y="26" width="125.19999999999999" height="24" rx="12" fill="#fbbf24" fill-opacity=".14"/>
+<circle class="dot" cx="416.8" cy="38" r="4" fill="#fbbf24"/>
+<text x="427.8" y="42.5" class="m" font-size="12" fill="#dbe8ff">pipx install</text>
+<text x="32" y="124" class="s" font-size="16" fill="#b9c7dc">Let your AI agent read your Telegram. CLI on your</text><text x="32" y="148" class="s" font-size="16" fill="#b9c7dc">real account, JSON output, read-only lock.</text><rect x="32" y="182" width="70" height="24" rx="6" fill="#6699d1" fill-opacity=".12"/><text x="43" y="198" class="m" font-size="12" fill="#9cc3ff">Python</text><rect x="110" y="182" width="78" height="24" rx="6" fill="#6699d1" fill-opacity=".12"/><text x="121" y="198" class="m" font-size="12" fill="#9cc3ff">MTProto</text><rect x="196" y="182" width="46" height="24" rx="6" fill="#6699d1" fill-opacity=".12"/><text x="207" y="198" class="m" font-size="12" fill="#9cc3ff">CLI</text>
+</svg>
