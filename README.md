@@ -23,9 +23,27 @@ business in Bratislava. Small team, short feedback loops, everything shipped to 
     <td width="50%"><a href="https://www.directheader.com/en/clinics"><img src="./assets/card-zerowait.svg" alt="Zero Wait Front Desk: AI front desk for private clinics" width="100%" /></a></td>
     <td width="50%"><a href="https://iveno.io"><img src="./assets/card-iveno.svg" alt="Iveno: online booking for salons, run from Claude or ChatGPT" width="100%" /></a></td>
   </tr>
+</table>
+
+## Open source
+
+My products stay closed, the tools under them are open. Most of these were pulled out of
+**Mira OS**, the AI operating system I run my companies on every day, stripped of anything
+private and released under MIT. Small, dependency free, tested in CI. Issues and pull
+requests are welcome.
+
+<table>
   <tr>
-    <td width="50%"><a href="https://github.com/Fogerqwak/mira-os"><img src="./assets/card-mira.svg" alt="Mira OS: personal AI operating system" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Fogerqwak/mira-os"><img src="./assets/card-mira.svg" alt="Mira OS: personal AI operating system, where these tools come from" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Fogerqwak/mcp-scoped"><img src="./assets/card-mcp-scoped.svg" alt="mcp-scoped: MCP server template with scoped API keys" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Fogerqwak/inboxctl"><img src="./assets/card-inboxctl.svg" alt="inboxctl: many Gmail accounts from one CLI" width="100%" /></a></td>
     <td width="50%"><a href="https://github.com/Fogerqwak/tgline"><img src="./assets/card-tgline.svg" alt="tgline: let your AI agent read your Telegram" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Fogerqwak/skillpack"><img src="./assets/card-skillpack.svg" alt="skillpack: lint, index and pin agent skills" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Fogerqwak/unit-guard"><img src="./assets/card-unit-guard.svg" alt="unit-guard: self healing watchdog for systemd user services" width="100%" /></a></td>
   </tr>
 </table>
 
@@ -34,6 +52,7 @@ business in Bratislava. Small team, short feedback loops, everything shipped to 
 - **Sell first, build second.** A feature exists when someone needs it, not when it looks cool on a roadmap.
 - **AI where it removes work.** Agents answer, book, remind and report. People make the decisions.
 - **Privacy by default.** EU based, GDPR is part of the design, not a checkbox at the end.
+- **Open tools, closed products.** What makes money stays mine, what helps other builders goes on GitHub.
 - **AI-native workflow.** I build with coding agents and personally review everything that ships.
 
 ## Stack
