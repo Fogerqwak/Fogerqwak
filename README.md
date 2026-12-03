@@ -20,11 +20,11 @@ business in Bratislava. Small team, short feedback loops, everything shipped to 
 
 <table>
   <tr>
-    <td width="50%"><a href="https://www.directheader.com/en/clinics"><img src="./assets/card-zerowait.svg" alt="Zero Wait Front Desk: AI front desk for private clinics" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Fogerqwak/zero-wait-front-desk"><img src="./assets/card-zerowait.svg" alt="Zero Wait Front Desk: AI front desk for private clinics" width="100%" /></a></td>
     <td width="50%"><a href="https://iveno.io"><img src="./assets/card-iveno.svg" alt="Iveno: online booking for salons, run from Claude or ChatGPT" width="100%" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://www.bohdansulyma.com"><img src="./assets/card-mira.svg" alt="Mira OS: personal AI operating system" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Fogerqwak/mira-os"><img src="./assets/card-mira.svg" alt="Mira OS: personal AI operating system" width="100%" /></a></td>
     <td width="50%"><a href="https://github.com/Fogerqwak/tgline"><img src="./assets/card-tgline.svg" alt="tgline: let your AI agent read your Telegram" width="100%" /></a></td>
   </tr>
 </table>
