@@ -23,18 +23,21 @@ business in Bratislava. Small team, short feedback loops, everything shipped to 
     <td width="50%"><a href="https://www.directheader.com/en/clinics"><img src="./assets/card-zerowait.svg" alt="Zero Wait Front Desk: AI front desk for private clinics" width="100%" /></a></td>
     <td width="50%"><a href="https://iveno.io"><img src="./assets/card-iveno.svg" alt="Iveno: online booking for salons, run from Claude or ChatGPT" width="100%" /></a></td>
   </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Fogerqwak/mira-os"><img src="./assets/card-mira.svg" alt="Mira OS: personal AI operating system, how it is built" width="100%" /></a></td>
+  </tr>
 </table>
 
 ## Open source
 
 My products stay closed, the tools under them are open. Most of these were pulled out of
-**Mira OS**, the AI operating system I run my companies on every day, stripped of anything
-private and released under MIT. Small, dependency free, tested in CI. Issues and pull
-requests are welcome.
+**Mira OS**, the AI operating system I run my companies on every day (Mira itself stays
+closed), stripped of anything private and released under MIT. Small and dependency free.
+Issues and pull requests are welcome.
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/Fogerqwak/mira-os"><img src="./assets/card-mira.svg" alt="Mira OS: personal AI operating system, where these tools come from" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Fogerqwak/tabpaw"><img src="./assets/card-tabpaw.svg" alt="tabpaw: let an AI agent work in your own Firefox tabs" width="100%" /></a></td>
     <td width="50%"><a href="https://github.com/Fogerqwak/mcp-scoped"><img src="./assets/card-mcp-scoped.svg" alt="mcp-scoped: MCP server template with scoped API keys" width="100%" /></a></td>
   </tr>
   <tr>
