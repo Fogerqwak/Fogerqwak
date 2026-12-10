@@ -48,6 +48,9 @@ Issues and pull requests are welcome.
     <td width="50%"><a href="https://github.com/Fogerqwak/skillpack"><img src="./assets/card-skillpack.svg" alt="skillpack: lint, index and pin agent skills" width="100%" /></a></td>
     <td width="50%"><a href="https://github.com/Fogerqwak/unit-guard"><img src="./assets/card-unit-guard.svg" alt="unit-guard: self healing watchdog for systemd user services" width="100%" /></a></td>
   </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Fogerqwak/talktype"><img src="./assets/card-talktype.svg" alt="talktype: offline voice dictation for GNOME" width="100%" /></a></td>
+  </tr>
 </table>
 
 ## How I work

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" width="560" height="230"><style>.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}</style>
+<rect x=".5" y=".5" width="559" height="229" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="32" y="44" class="m" font-size="12" fill="#7d8590" letter-spacing="2">OPEN SOURCE</text>
+<rect x="401" y="26" width="127" height="24" rx="12" fill="none" stroke="#30363d"/>
+<circle cx="415" cy="38" r="3.5" fill="#4493f8"/>
+<text x="425" y="42" class="m" font-size="12" fill="#9198a1">runs offline</text>
+<text x="31" y="86" class="s" font-size="30" font-weight="700" fill="#f0f3f6" letter-spacing="-.5">talktype</text>
+<text x="32" y="124" class="s" font-size="15" fill="#9198a1">Voice dictation for GNOME. Press a key, talk, the</text>
+<text x="32" y="148" class="s" font-size="15" fill="#9198a1">text lands where your cursor is. Local Whisper.</text>
+<rect x="32" y="180" width="65" height="24" rx="6" fill="none" stroke="#30363d"/><text x="43" y="196" class="m" font-size="12" fill="#9198a1">Python</text><rect x="105" y="180" width="123" height="24" rx="6" fill="none" stroke="#30363d"/><text x="116" y="196" class="m" font-size="12" fill="#9198a1">faster-whisper</text><rect x="236" y="180" width="58" height="24" rx="6" fill="none" stroke="#30363d"/><text x="247" y="196" class="m" font-size="12" fill="#9198a1">GNOME</text></svg>
